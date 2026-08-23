@@ -1,0 +1,217 @@
+<!DOCTYPE html> <html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пользовательское соглашение | LoveAngel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --primary-color: #d53369;
+            --secondary-color: #daae51;
+            --accent-gradient: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+            --text-main: #2d3748;
+            --text-muted: #718096;
+            --border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #fff0f5 0%, #f3e7e8 100%);
+            color: var(--text-main);
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 50px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(213, 51, 105, 0.08);
+            border: 1px solid var(--border-color);
+        }
+
+        .header-banner {
+            background: var(--accent-gradient);
+            color: white;
+            padding: 35px 40px;
+            border-radius: 16px;
+            margin: -50px -50px 40px -50px;
+            box-shadow: 0 10px 25px rgba(255, 117, 140, 0.3);
+        }
+
+        .header-banner h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .header-banner p {
+            font-size: 15px;
+            opacity: 0.95;
+            font-weight: 400;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 19px;
+            font-weight: 600;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 18px;
+            background: var(--accent-gradient);
+            border-radius: 3px;
+        }
+
+        p, li {
+            font-size: 15px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(255, 240, 245, 0.6) 0%, rgba(255, 255, 255, 0.9) 100%);
+            border: 1px solid rgba(255, 117, 140, 0.2);
+            border-radius: 16px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+        }
+
+        .contact-box h3 {
+            color: var(--primary-color);
+            font-size: 18px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .contact-box p {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .tg-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #0088cc;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+        }
+
+        .tg-btn:hover {
+            background: #0077b5;
+            transform: translateY(-2px);
+ box-shadow: 0 6px 20px rgba(0, 136, 204, 0.4);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 40px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: opacity 0.2s;
+        }
+
+        .back-link:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+            .header-banner {
+                margin: -25px -25px 30px -25px;
+                padding: 25px;
+            }
+            .header-banner h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-banner">
+            <h1>Пользовательское соглашение</h1>
+            <p>Правила сервиса и политика обработки изображений</p>
+        </div>
+
+        <p>Настоящий документ регулирует условия работы данного веб-ресурса. Пожалуйста, внимательно ознакомьтесь с правилами до начала использования функционала сайта.</p>
+
+        <h2>1. Использование веб-камеры</h2>
+        <p>При взаимодействии со страницами сайта система может запрашивать доступ к вашей веб-камере с целью автоматической или интерактивной фотофиксации.</p>
+
+        <h2>2. Цели сбора данных</h2>
+        <p>Полученные снимки сохраняются в базе данных проекта и используются исключительно в рамках работы развлекательного функционала ресурса.</p>
+
+        <h2>3. Согласие пользователя</h2>
+        <p>Предоставляя доступ к камере в браузере и нажимая кнопки интерфейса, вы подтверждаете:</p>
+        <ul>
+            <li>Что вы действуете добровольно и осознанно;</li>
+            <li>Что вы согласны на фиксацию и отображение вашего фото на сайте;</li>
+            <li>Что вы достигли совершеннолетия или действуете с ведома родителей/опекунов.</li>
+        </ul>
+
+        <h2>4. Ограничение ответственности</h2>
+        <p>Проект создан в ознакомительных и развлекательных целях и предоставляется «как есть». Администратор не несет ответственности за возможные технические перебои.</p>
+
+        <div class="contact-box">
+            <h3>Связаться с разработчиком</h3>
+            <p>Если у вас возникли вопросы, предложения или вы хотите запросить удаление вашего фото, напишите мне в Telegram:</p>
+            <a href="https://t.me/zuzu_sll" class="tg-btn" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2L2 9.5l7.5 3.5L21.5 2z"/><path d="M9.5 13l3 8 3.5-5.5"/></svg>
+                Написать в Telegram
+            </a>
+        </div>
+
+        <a href="https://loveangel.by" class="back-link">&larr; Вернуться на главную</a>
+    </div>
+
+</body>
+</html>
